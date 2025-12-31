@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tutor Dashboard - Green Ways College</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="logo">
+                <div class="logo-icon">GW</div>
+                <span>Green Ways College</span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="admin.html">Admin</a></li>
+                <li><a href="student.html">Student</a></li>
+                <li><a href="tutor.html">Tutor</a></li>
+            </ul>
+            <div>
+                <span style="margin-right: 1rem; opacity: 0.9;">Dr. Sarah Johnson</span>
+                <a href="index.html" class="btn btn-outline">Logout</a>
+            </div>
+        </nav>
+    </header>
+
+    <div class="dashboard">
+        <aside class="sidebar">
+            <h3>Tutor Menu</h3>
+            <ul class="sidebar-menu">
+                <li><a href="#dashboard" class="active">Dashboard</a></li>
+                <li><a href="#my-courses">My Courses</a></li>
+                <li><a href="#students">My Students</a></li>
+                <li><a href="#assignments">Assignments</a></li>
+                <li><a href="#grading">Grade Submissions</a></li>
+                <li><a href="#materials">Course Materials</a></li>
+                <li><a href="#schedule">Schedule</a></li>
+                <li><a href="#profile">My Profile</a></li>
+            </ul>
+        </aside>
+
+        <main class="main-content">
+            <h1 style="color: #1f2937; margin-bottom: 2rem;">Tutor Dashboard - Dr. Sarah Johnson</h1>
+
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <div class="stat-label">Active Courses</div>
+                    <div class="stat-value">8</div>
+                    <div style="color: #10b981; font-size: 0.9rem; margin-top: 0.5rem;">2 new this month</div>
+                </div>
+                <div class="stat-card blue">
+                    <div class="stat-label">Total Students</div>
+                    <div class="stat-value">247</div>
+                    <div style="color: #3b82f6; font-size: 0.9rem; margin-top: 0.5rem;">Across all courses</div>
+                </div>
+                <div class="stat-card orange">
+                    <div class="stat-label">Pending Grades</div>
+                    <div class="stat-value">23</div>
+                    <div style="color: #f59e0b; font-size: 0.9rem; margin-top: 0.5rem;">Awaiting review</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-label">Course Rating</div>
+                    <div class="stat-value">⭐ 4.9</div>
+                    <div style="color: #6b7280; font-size: 0.9rem; margin-top: 0.5rem;">Average rating</div>
+                </div>
+            </div>
+
+            <div class="card">
+                <h2>My Courses</h2>
+                <div class="course-grid">
+                    <div class="course-card">
+                        <div class="course-thumbnail">💻</div>
+                        <div class="course-info">
+                            <div class="course-title">Web Development Fundamentals</div>
+                            <div class="course-meta">12 Weeks • Beginner Level</div>
+                            <div style="margin: 1rem 0;">
+                                <div style="display: flex; justify-content: space-between; margin-bottom: 0.5rem;">
+                                    <span style="font-size: 0.9rem; color: #6b7280;">Enrolled Students</span>
+                                    <span style="font-weight: 600;">87</span>
+                                </div>
+                                <div style="display: flex; justify-content: space-between; margin-bottom: 0.5rem;">
+                                    <span style="font-size: 0.9rem; color: #6b7280;">Avg. Progress</span>
+                                    <span style="font-weight: 600;">62%</span>
+                                </div>
+                                <div style="display: flex; justify-content: space-between;">
+                                    <span style="font-size: 0.9rem; color: #6b7280;">Rating</span>
+                                    <span style="font-weight: 600;">⭐ 4.9</span>
+                                </div>
+                            </div>
+                            <button class="btn btn-primary" style="width: 100%;">Manage Course</button>
+                        </div>
+                    </div>
+
+                    <div class="course-card">
+                        <div class="course-thumbnail" style="background: linear-gradient(135deg, #3b82f6, #2563eb);">⚛️</div>
+                        <div class="course-info">
+                            <div class="course-title">Advanced JavaScript</div>
+                            <div class="course-meta">10 Weeks • Advanced</div>
+                            <div style="margin: 1rem 0;">
+                                <div style="display: flex; justify-content: space-between; margin-bottom: 0.5rem;">
+                                    <span style="font-size: 0.9rem; color: #6b7280;">Enrolled Students</span>
+                                    <span style="font-weight: 600;">45</span>
+                                </div>
+                                <div style="display: flex; justify-content: space-between; margin-bottom: 0.5rem;">
+                                    <span style="font-size: 0.9rem; color: #6b7280;">Avg. Progress</span>
+                                    <span style="font-weight: 600;">48%</span>
+                                </div>
+                                <div style="display: flex; justify-content: space-between;">
+                                    <span style="font-size: 0.9rem; color: #6b7280;">Rating</span>
+                                    <span style="font-weight: 600;">⭐ 4.8</span>
+                                </div>
+                            </div>
+                            <button class="btn btn-primary" style="width: 100%;">Manage Course</button>
+                        </div>
+                    </div>
+
+                    <div class="course-card">
+                        <div class="course-thumbnail" style="background: linear-gradient(135deg, #10b981, #059669);">🎯</div>
+                        <div class="course-info">
+                            <div class="course-title">React Development</div>
+                            <div class="course-meta">14 Weeks • Intermediate</div>
+                            <div style="margin: 1rem 0;">
+                                <div style="display: flex; justify-content: space-between; margin-bottom: 0.5rem;">
+                                    <span style="font-size: 0.9rem; color: #6b7280;">Enrolled Students</span>
+                                    <span style="font-weight: 600;">115</span>
+                                </div>
+                                <div style="display: flex; justify-content: space-between; margin-bottom: 0.5rem;">
+                                    <span style="font-size: 0.9rem; color: #6b7280;">Avg. Progress</span>
+                                    <span style="font-weight: 600;">71%</span>
+                                </div>
+                                <div style="display: flex; justify-content: space-between;">
+                                    <span style="font-size: 0.9rem; color: #6b7280;">Rating</span>
+                                    <span style="font-weight: 600;">⭐ 5.0</span>
+                                </div>
+                            </div>
+                            <button class="btn btn-primary" style="width: 100%;">Manage Course</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card">
+                <h2>Pending Submissions for Grading</h2>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Student</th>
+                            <th>Assignment</th>
+                            <th>Course</th>
+                            <th>Submitted</th>
+                            <th>Action</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>John Anderson</td>
+                            <td>Final Project - Build a Website</td>
+                            <td>Web Development Fundamentals</td>
+                            <td>2 hours ago</td>
+                            <td><a href="#" class="btn btn-primary" style="padding: 0.4rem 1rem; font-size: 0.9rem;">Grade Now</a></td>
+                        </tr>
+                        <tr>
+                            <td>Emma Williams</td>
+                            <td>React Component Assignment</td>
+                            <td>React Development</td>
+                            <td>5 hours ago</td>
+                            <td><a href="#" class="btn btn-primary" style="padding: 0.4rem 1rem; font-size: 0.9rem;">Grade Now</a></td>
+                        </tr>
+                        <tr>
+                            <td>Michael Brown</td>
+                            <td>JavaScript ES6 Features Quiz</td>
+                            <td>Advanced JavaScript</td>
+                            <td>1 day ago</td>
+                            <td><a href="#" class="btn btn-primary" style="padding: 0.4rem 1rem; font-size: 0.9rem;">Grade Now</a></td>
+                        </tr>
+                        <tr>
+                            <td>Sophia Davis</td>
+                            <td>HTML/CSS Responsive Design</td>
+                            <td>Web Development Fundamentals</td>
+                            <td>1 day ago</td>
+                            <td><a href="#" class="btn btn-primary" style="padding: 0.4rem 1rem; font-size: 0.9rem;">Grade Now</a></td>
+                        </tr>
+                        <tr>
+                            <td>Oliver Martinez</td>
+                            <td>State Management Project</td>
+                            <td>React Development</td>
+                            <td>2 days ago</td>
+                            <td><a href="#" class="btn btn-primary" style="padding: 0.4rem 1rem; font-size: 0.9rem;">Grade Now</a></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <div class="card">
+                <h2>Student Performance Overview</h2>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Student Name</th>
+                            <th>Course</th>
+                            <th>Progress</th>
+                            <th>Assignments</th>
+                            <th>Grade</th>
+                            <th>Status</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>John Anderson</td>
+                            <td>Web Development Fundamentals</td>
+                            <td>
+                                <div class="progress-bar" style="width: 150px;">
+                                    <div class="progress-fill" style="width: 65%;"></div>
+                                </div>
+                                <span style="font-size: 0.85rem; color: #6b7280;">65%</span>
+                            </td>
+                            <td>8/12</td>
+                            <td><span style="color: #10b981; font-weight: 600;">88%</span></td>
+                            <td><span class="badge badge-success">On Track</span></td>
+                        </tr>
+                        <tr>
+                            <td>Emma Williams</td>
+                            <td>React Development</td>
+                            <td>
+                                <div class="progress-bar" style="width: 150px;">
+                                    <div class="progress-fill" style="width: 78%;"></div>
+                                </div>
+                                <span style="font-size: 0.85rem; color: #6b7280;">78%</span>
+                            </td>
+                            <td>11/14</td>
+                            <td><span style="color: #10b981; font-weight: 600;">94%</span></td>
+                            <td><span class="badge badge-success">Excellent</span></td>
+                        </tr>
+                        <tr>
+                            <td>Michael Brown</td>
+                            <td>Advanced JavaScript</td>
+                            <td>
+                                <div class="progress-bar" style="width: 150px;">
+                                    <div class="progress-fill" style="width: 42%;"></div>
+                                </div>
+                                <span style="font-size: 0.85rem; color: #6b7280;">42%</span>
+                            </td>
+                            <td>5/10</td>
+                            <td><span style="color: #10b981; font-weight: 600;">81%</span></td>
+                            <td><span class="badge badge-success">On Track</span></td>
+                        </tr>
+                        <tr>
+                            <td>Sophia Davis</td>
+                            <td>Web Development Fundamentals</td>
+                            <td>
+                                <div class="progress-bar" style="width: 150px;">
+                                    <div class="progress-fill" style="width: 35%;"></div>
+                                </div>
+                                <span style="font-size: 0.85rem; color: #6b7280;">35%</span>
+                            </td>
+                            <td>4/12</td>
+                            <td><span style="color: #f59e0b; font-weight: 600;">72%</span></td>
+                            <td><span class="badge badge-warning">Needs Support</span></td>
+                        </tr>
+                        <tr>
+                            <td>Oliver Martinez</td>
+                            <td>React Development</td>
+                            <td>
+                                <div class="progress-bar" style="width: 150px;">
+                                    <div class="progress-fill" style="width: 91%;"></div>
+                                </div>
+                                <span style="font-size: 0.85rem; color: #6b7280;">91%</span>
+                            </td>
+                            <td>13/14</td>
+                            <td><span style="color: #10b981; font-weight: 600;">96%</span></td>
+                            <td><span class="badge badge-success">Excellent</span></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <div class="card">
+                <h2>Course Materials & Resources</h2>
+                <div style="display: grid; gap: 1rem; margin-top: 1rem;">
+                    <div style="background: #f3f4f6; padding: 1.5rem; border-radius: 8px; display: flex; justify-content: space-between; align-items: center;">
+                        <div>
+                            <div style="font-weight: 600; color: #1f2937; margin-bottom: 0.3rem;">📄 Module 1: Introduction to HTML</div>
+                            <div style="font-size: 0.9rem; color: #6b7280;">Web Development Fundamentals</div>
+                        </div>
+                        <a href="#" class="btn btn-secondary">Edit</a>
+                    </div>
+                    <div style="background: #f3f4f6; padding: 1.5rem; border-radius: 8px; display: flex; justify-content: space-between; align-items: center;">
+                        <div>
+                            <div style="font-weight: 600; color: #1f2937; margin-bottom: 0.3rem;">🎥 Video: Advanced React Hooks</div>
+                            <div style="font-size: 0.9rem; color: #6b7280;">React Development</div>
+                        </div>
+                        <a href="#" class="btn btn-secondary">Edit</a>
+                    </div>
+                    <div style="background: #f3f4f6; padding: 1.5rem; border-radius: 8px; display: flex; justify-content: space-between; align-items: center;">
+                        <div>
+                            <div style="font-weight: 600; color: #1f2937; margin-bottom: 0.3rem;">📝 Assignment: Async JavaScript</div>
+                            <div style="font-size: 0.9rem; color: #6b7280;">Advanced JavaScript</div>
+                        </div>
+                        <a href="#" class="btn btn-secondary">Edit</a>
+                    </div>
+                </div>
+                <button class="btn btn-primary" style="margin-top: 1.5rem;">+ Add New Material</button>
+            </div>
+
+            <div class="card">
+                <h2>Quick Actions</h2>
+                <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1rem; margin-top: 1.5rem;">
+                    <button class="btn btn-primary" style="padding: 1rem;">📢 Post Announcement</button>
+                    <button class="btn btn-primary" style="padding: 1rem;">📝 Create Assignment</button>
+                    <button class="btn btn-primary" style="padding: 1rem;">📊 View Analytics</button>
+                    <button class="btn btn-primary" style="padding: 1rem;">💬 Message Students</button>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <footer>
+        <p>&copy; 2024 Green Ways College. All rights reserved.</p>
+    </footer>
+</body>
+</html>
